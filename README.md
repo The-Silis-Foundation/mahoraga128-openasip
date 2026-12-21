@@ -1,4 +1,4 @@
-# Bare-Metal OpenASIP / TCE Compiler for Mahoraga (`openasip-mahoraga128`)
+# Bare-Metal OpenASIP / TCE Compiler for Mahoraga (`mahoraga128-openasip`)
 
 [![Mahoraga128 RTL](https://img.shields.io/badge/RTL-mahoraga128-1f6feb?style=flat-square&logo=github)](https://github.com/The-Silis-Foundation/mahoraga128)
 [![LLVM / Clang-24](https://img.shields.io/badge/Compiler-llvm--mahoraga128-0969da?style=flat-square&logo=llvm)](https://github.com/The-Silis-Foundation/llvm-mahoraga128)
