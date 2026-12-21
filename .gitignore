@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.pyc
+*.o
+*.so
+*.opb
+*.tpef
+*.elf
+*.hex
+*.log
